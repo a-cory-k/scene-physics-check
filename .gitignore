@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+out/
+.cache/
+examples/demo_scene/
+.DS_Store
